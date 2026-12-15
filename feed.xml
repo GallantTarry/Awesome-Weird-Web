@@ -6,6 +6,14 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Sablet</title>
+      <link>https://sablet.xn--udsye.art/</link>
+      <guid isPermaLink="true">https://sablet.xn--udsye.art/</guid>
+      <description>A quiet, anonymous one-way reading room curated by a silent black cat with no sign-in, feeds, or replies.</description>
+      <category>Communities</category>
+      <pubDate>Tue, 15 Dec 2026 04:08:08 GMT</pubDate>
+    </item>
+    <item>
       <title>DarkPattern.games</title>
       <link>https://www.darkpattern.games/</link>
       <guid isPermaLink="true">https://www.darkpattern.games/</guid>
