@@ -33,7 +33,7 @@
 - [Values Based Software](https://valuesbased.software/) - A gathering and talk series about software as a form of self-expression.
 - [The Yesterweb](https://yesterweb.org/) - An archive of a web revival community, including its manifesto, zine, and account of how the community organized.
 - [threads.garden](https://threads.garden/) - Start a conversation with a link and build a thread out of replies from around the web.
-- [Sablet](https://sablet.xn--udsye.art/) - An anonymous one-way reading room curated by a silent black cat, where strangers leave wax-sealed notes and fetch stray pages with no accounts or replies.
+- [Sablet](https://sablet.xn--udsye.art/) - A quiet, anonymous one-way reading room curated by a silent black cat with no sign-in, feeds, or replies.
 
 ## Tools
 
